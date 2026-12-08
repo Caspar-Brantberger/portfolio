@@ -24,6 +24,11 @@ export default function Hero() {
             GitHub
         </a>
         </div>
+        <img
+    src="/images/profile.png"
+    alt="Caspar Brantberger"
+    className="profile-image"
+    />
     </section>
     )
 }

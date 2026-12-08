@@ -73,6 +73,14 @@ export default function Experience() {
             Technologies: Java, Spring Boot, Angular, TypeScript,
             PostgreSQL, Python, FastAPI, LightGBM.
             </p>
+            <a
+    href="/certificates/gaddr-certificate.jpg"
+    target="_blank"
+    rel="noopener noreferrer"
+    className="btn secondary"
+    >
+    View Internship Certificate
+    </a>
         </article>
 
         </div>
