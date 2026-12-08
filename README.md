@@ -1,76 +1,81 @@
-# React + TypeScript + Vite
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# Personal Developer Portfolio
 
-Currently, two official plugins are available:
+My personal developer portfolio showcasing my projects,
+technical skills, professional experience and passion
+for software development.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## Live Website
 
-## React Compiler
+[Visit my portfolio](https://caspar-brantberger.vercel.app/)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## Tech Stack
 
-## Expanding the ESLint configuration
+- React
+- TypeScript
+- Vite
+- CSS
+- Git & GitHub
+- Vercel
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+## Features
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+- Responsive and modern dark-themed design
+- Interactive featured project carousel
+- Expandable project categories
+- Project image galleries
+- Data-driven project presentation
+- Professional experience and education
+- Downloadable CVs
+- Internship certificate
+- Contact information and social links
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+## Architecture
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+The application follows a component-based architecture
+with separation between presentation, data and types.
 
-```
+- `src/components` - Reusable React components
+- `src/data` - Project information
+- `src/types` - TypeScript interfaces
+- `public` - Static assets and documents
 
-You can also install [eslint-plugin-react-x](https://npmx.dev/package/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://npmx.dev/package/eslint-plugin-react-dom) for React-specific lint rules:
+## Getting Started
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+Clone the repository:
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+    git clone https://github.com/Caspar-Brantberger/portfolio.git
 
-```
-"# portfolio" 
+Install dependencies:
+
+    npm install
+
+Start the development server:
+
+    npm run dev
+
+Create a production build:
+
+    npm run build
+
+## Deployment
+
+The application is hosted on Vercel with automatic
+deployments from the main branch on GitHub.
+
+## Design Principles
+
+- KISS (Keep It Simple)
+- DRY (Don't Repeat Yourself)
+- Separation of Concerns
+- Reusability
+- Maintainability
+
+## Author
+
+**Caspar Brantberger**
+
+Software Developer passionate about fullstack development,
+backend engineering and artificial intelligence.
+
+[GitHub](https://github.com/Caspar-Brantberger)
